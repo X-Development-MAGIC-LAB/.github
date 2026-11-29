@@ -4,6 +4,8 @@
 
 **Public • Free access to everyone • Open to participation**
 
+**Owner and Head of Operations:** Shane Pingleton
+
 Welcome! X Development MAGIC✨️LAB is a public organization intended to make development, learning, technology, and innovation accessible to everyone.
 
 - Publicly available organization resources are free to access.
