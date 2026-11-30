@@ -20,6 +20,7 @@ Welcome! X Development MAGIC✨️LAB is a public organization intended to make 
 To discuss sponsoring the organization or making a donation, please contact the organization through its GitHub page. No payment or donation link is published in this repository at this time.
 
 ## Developer Logo
+![X Development MAGIC LAB logo](logo.png)
 
 The developer mark represents the development identity of X Development MAGIC✨️LAB.
 
